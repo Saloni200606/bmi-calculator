@@ -1,0 +1,77 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  text-align: center;
+}
+.App{
+  margin-top: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+}
+
+.container {
+  box-shadow: 0px 0px 12px #ccc;
+  border-radius: 8px;
+  padding: 3rem;
+}
+
+label {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.ht{
+  margin-top: 20px;
+  
+}
+
+input{
+  width: 100%;
+  font-size: 1.2 rem;
+  padding: 15px 2px;
+  margin: 20px 0;
+}
+
+.btn{
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 2.5rem;
+  font-size: 1.2rem;
+  margin: 8px 0;
+  padding: 15px 0;
+  background-color: #0077EE;
+  color: #fff;
+  border: 2px solid #333;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover{
+  color:yellow
+}
+
+.btn-outline{
+  background-color: #fff;
+  color: #285491;
+}
+
+
+.center{
+  text-align: center;
+  margin: 24px 0;
+}
+
+p{
+  margin: 10px 0;
+}
